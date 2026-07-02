@@ -151,12 +151,12 @@ const WorkSection = () => {
 								/>
 							</div>
 						</CardContent>
-						<CardFooter className="flex justify-between">
-							<div>
+						<CardFooter className="flex justify-between gap-12">
+							<div className="flex-1">
 								<h3 className="font-syne text-xl font-extrabold tracking-tight">
 									Company flyer
 								</h3>
-								<p className="mt-2 text-sm leading-relaxed text-[#a4a4b3] sm:text-[0.82rem] w-sm">
+								<p className="mt-2 text-sm leading-relaxed text-[#a4a4b3] sm:text-[0.82rem]">
 									Created a professional marketing flyer to promote the
 									company&apos;s products and services while maintaining brand
 									consistency.
@@ -208,7 +208,7 @@ const WorkSection = () => {
 					if (!open) setActivePoster(null);
 				}}
 			>
-				<DialogContent className="max-w-[45%] bg-black">
+				<DialogContent className="w-[90%] sm:max-w-[70%] lg:max-w-[45%] bg-black">
 					{activePoster && (
 						<div className="relative aspect-square w-full bg-black">
 							<Image
@@ -217,7 +217,6 @@ const WorkSection = () => {
 								fill
 								unoptimized
 								className="object-contain"
-								sizes="(max-width: 640px) 100vw, 80vw"
 								priority
 							/>
 						</div>
