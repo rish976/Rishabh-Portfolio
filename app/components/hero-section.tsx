@@ -82,7 +82,7 @@ export default function HeroSection() {
 						<div className="anim-slide-up-4 grid grid-cols-2 gap-x-6 gap-y-5 pt-6 border-t border-white/[0.07] sm:grid-cols-3 sm:gap-8">
 							{[
 								{ value: "10+", label: "Projects shipped" },
-								{ value: "1 year", label: "of experience" },
+								{ value: "1+ year", label: "of experience" },
 								{ value: "98%", label: "Client satisfaction" },
 							].map(({ value, label }) => (
 								<div key={label}>

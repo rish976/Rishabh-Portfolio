@@ -116,7 +116,7 @@ const AboutSection = () => {
 								</div>
 							))}
 						</div>
-						<div className="rounded-2xl border border-white/10 bg-[#0d0d14] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#c6f135]/35 hover:shadow-[0_0_32px_rgba(198,241,53,0.08)]">
+						<div className="mt-8 rounded-2xl border border-white/10 bg-[#0d0d14] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#c6f135]/35 hover:shadow-[0_0_32px_rgba(198,241,53,0.08)]">
 							<h3 className="font-syne text-base font-bold tracking-tight">
 								Logos and Banners Designing
 							</h3>

@@ -25,6 +25,7 @@ const Navbar = () => {
 							alt="Logo"
 							className="rounded-full"
 							fill
+							loading="eager"
 							src="/rishabh-img.webp"
 						/>
 					</div>

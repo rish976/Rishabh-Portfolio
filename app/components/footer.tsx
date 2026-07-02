@@ -3,11 +3,7 @@ import Link from "next/link";
 const socialLinks = [
 	{
 		label: "LinkedIn",
-		href: "https://www.linkedin.com",
-	},
-	{
-		label: "Twitter",
-		href: "https://x.com",
+		href: "https://www.linkedin.com/in/rishabh-jha-7883a3270?utm_source=share_via&utm_content=profile&utm_medium=member_android",
 	},
 ];
 
@@ -30,7 +26,7 @@ const Footer = () => {
 				<div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between max-w-6xl mx-auto">
 					<div>
 						<p className="font-syne text-sm font-extrabold tracking-tight sm:text-sm">
-							© All rights reserved to Rishabh jha - Portfolio
+							© All rights reserved to Rishabh jha - Portfolio ❤️
 						</p>
 					</div>
 
